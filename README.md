@@ -4,6 +4,18 @@ Claude Code 技能。把「方法描述 + 圖說（caption）」壓成**一份**
 
 > **只產出 prompt，不產出圖。** 產物是一段可直接複製的 fenced code block，你再把它丟給 Codex（產 SVG / TikZ / matplotlib 程式碼）或丟給影像模型。
 
+## 為什麼只產 prompt？
+
+- **Claude 本身不能出圖。** 它產不出點陣圖或向量圖檔，所以硬要它「畫圖」是死路。這個技能把 Claude 擅長的事（把粗略描述壓成精準、無歧義的規格）做到極致，出圖交給會出圖的工具。
+- **Prompt 通用性遠大於圖檔。** 一份寫死的圖只能用一次；一份好的 prompt 可以反覆餵給不同 agent／模型，換風格、換格式、微調都只要改 prompt。
+- **更彈性、不綁模型。** 你可以自己把 prompt 拿去給 **GPT、Gemini、Midjourney、DALL-E** 等任何模型出圖，或給任何能寫程式碼的 agent 產 SVG/TikZ。技能不替你選模型，選擇權在你手上。
+
+### 搭配 Codex → 可以直接出圖
+
+如果你環境裝了 **Codex**（例如 Claude Code 的 codex plugin），流程可以一路到底：figprompt 產 prompt → 交給 Codex → Codex 直接產出 SVG / TikZ / matplotlib 程式碼，再跑出實際圖檔。等於 Claude 端負責「想清楚要畫什麼」，Codex 端負責「把它畫出來」。
+
+沒有 Codex 也沒差 —— 複製 prompt 貼給任何影像模型或會寫程式的 agent 即可。
+
 ## 血緣關係（Lineage）
 
 改編自 **PaperBanana**（*PaperBanana: Automating Academic Illustration For AI Scientists*，Google LLC，Apache-2.0）。
