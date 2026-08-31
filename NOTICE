@@ -1,0 +1,12 @@
+paperbanana-figprompt
+Copyright 2026 rlongdragon
+
+This product includes material derived from PaperBanana
+("PaperBanana: Automating Academic Illustration For AI Scientists"),
+Copyright Google LLC, licensed under the Apache License, Version 2.0.
+Source: https://github.com/dwzhu-pku/PaperBanana
+
+Specifically, skills/figprompt/style-guide.md is condensed and adapted from
+PaperBanana's style_guides/neurips2025_diagram_style_guide.md. The figprompt
+skill workflow is inspired by the PaperBanana plan/style/generate/self-critique
+pipeline, reworked into a prompt-compilation skill for Claude Code.
