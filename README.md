@@ -10,11 +10,13 @@ Claude Code 技能。把「方法描述 + 圖說（caption）」壓成**一份**
 - **Prompt 通用性遠大於圖檔。** 一份寫死的圖只能用一次；一份好的 prompt 可以反覆餵給不同 agent／模型，換風格、換格式、微調都只要改 prompt。
 - **更彈性、不綁模型。** 你可以自己把 prompt 拿去給 **GPT、Gemini、Midjourney、DALL-E** 等任何模型出圖，或給任何能寫程式碼的 agent 產 SVG/TikZ。技能不替你選模型，選擇權在你手上。
 
-### 搭配 Codex → 可以直接出圖
+### 搭配 Codex → 直接把圖生出來
 
-如果你環境裝了 **Codex**（例如 Claude Code 的 codex plugin），流程可以一路到底：figprompt 產 prompt → 交給 Codex → Codex 直接產出 SVG / TikZ / matplotlib 程式碼，再跑出實際圖檔。等於 Claude 端負責「想清楚要畫什麼」，Codex 端負責「把它畫出來」。
+**figprompt 本身只產 prompt；但只要環境裝了 Codex，Codex 就能直接把圖生出來。** 兩者一搭，你等於有了完整「描述 → 成品圖」的流程，不用自己再把 prompt 貼去別的地方。
 
-沒有 Codex 也沒差 —— 複製 prompt 貼給任何影像模型或會寫程式的 agent 即可。
+流程：figprompt 產 prompt → 交給 Codex → **Codex 直接產出圖**（SVG / TikZ / matplotlib，一路到實際圖檔）。分工是：Claude 端想清楚「要畫什麼」，Codex 端負責「把它畫出來」。
+
+沒有 Codex 也沒差 —— 複製 prompt 貼給任何影像模型（GPT、Gemini…）或會寫程式的 agent，一樣能出圖。
 
 ## 血緣關係（Lineage）
 
